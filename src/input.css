@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@utility container {
+  padding: 20px;
+  max-width: 1280px;
+  margin-right: auto;
+  margin-left: auto;
+}
+@layer components {
+  .btn {
+    @applay rounded font-semibold px-4 py-2 ;
+  }
+  .btn-main {
+    @apply bg-main-400;
+  }
+  .btn-outline-main {
+    @apply border-main-400 border-1 hover:text-main-700 transition-all duration-300;
+  }
+  .btn-danger {
+    @apply bg-red-400;
+  }
+}
+@theme {
+  --color-main-700: var(--color-blue-700);
+  --color-main-600: var(--color-blue-600);
+  --color-main-100: var(--color-blue-100);
+  --color-main-200: var(--color-blue-200);
+  --color-main-300: var(--color-blue-300);
+  --color-main-400: var(--color-blue-400);
+  --color-secoundary: var(--color-gray-700);
+
+  --breakpoint-small-screen: 700px;
+
+  --spacing: 3px;
+  --text-large-size: 30px;
+}
